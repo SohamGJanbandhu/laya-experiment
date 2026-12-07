@@ -1,0 +1,16 @@
+# Virtual environment (large, machine-specific)
+venv/
+.venv/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Generated test output: contains scanned VA mail and multi-hundred-MB PDFs
+testing output/
+
+# Env / secrets
+.env
+.env.*
+*.pem
+*.key
